@@ -13,13 +13,13 @@
   },
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
-    "@cloudflare/vitest-pool-workers": "^0.8.59",
-    "@cloudflare/workers-types": "^4.20250801.0",
+    "@cloudflare/vitest-pool-workers": "^0.8.68",
+    "@cloudflare/workers-types": "^4.20250831.0",
     "@line/bot-sdk": "^9.9.0",
     "@types/uuid": "^10.0.0",
     "typescript": "^5.9.2",
     "vitest": "~3.2.4",
-    "wrangler": "^4.27.0"
+    "wrangler": "^4.33.1"
   },
   "dependencies": {
     "@notion-md-converter/core": "^0.12.1",
